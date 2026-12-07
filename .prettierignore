@@ -1,0 +1,23 @@
+
+# Dependências
+node_modules/
+
+# Compilação e cache
+dist/
+.parcel-cache/
+
+# Relatórios de testes
+coverage/
+test-results/
+playwright-report/
+
+# Arquivos gerados automaticamente
+package-lock.json
+
+# Configurações locais
+.env
+.env.*
+*.log
+
+# Recursos de terceiros
+src/assets/fonts/
